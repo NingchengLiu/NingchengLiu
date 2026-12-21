@@ -1,52 +1,57 @@
-# Hi, I'm Lucas 👋
+![Lucas Liu · Data Scientist](assets/banner.svg)
 
-🎓 Master of Management Analytics (MMA) @ Rotman School of Management  
-📍 Toronto, Canada  
-📊 Data Science | Machine Learning | Financial Analytics  
+**Data Scientist @ Canadian Heritage, Government of Canada**<br>
+🎓 Master of Management Analytics @ Rotman, University of Toronto<br>
+🎓 Bachelor of Commerce in Finance @ University of Toronto<br>
+📍 Toronto, Canada
 
-I'm a results-driven data scientist with a strong finance background, passionate about transforming business problems into data-driven solutions. I enjoy building predictive models, analyzing large datasets, and communicating insights clearly to both technical and non-technical stakeholders.
+**Hi, I'm Lucas 👋**<br>
+I'm a Data Scientist with a background in finance and management analytics. I'm particularly interested in predictive modeling, natural language processing, and the practical applications of AI.
 
----
+Outside of work, I enjoy building interactive applications, exploring new technologies, and occasionally making my favorite video games a little smarter.
 
-## 🔍 What I Do
-- Build end-to-end **machine learning pipelines**
-- Develop **predictive models** for business & finance use cases
-- Analyze large datasets using **Python, SQL, and R**
-- Create **data visualizations & dashboards** for decision-making
-- Apply **AI model evaluation & risk-aware analytics**
+[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/lucas-liu1230/) &nbsp; [![Email](assets/email.svg)](mailto:ningcheng1230@gmail.com)
 
----
+## Selected projects
 
-## 🛠️ Technical Skills
+### 🤖 Generative AI & NLP
 
-**Programming & Analytics**  
-- Python (Pandas, NumPy, Scikit-Learn, TensorFlow/Keras)  
-- SQL, R  
-- Excel (Power Query, Pivot Tables,VBA)
- 
+#### [Stardew Valley AI Assistant](https://github.com/NingchengLiu/Startdew_Valley_RAG) · [Watch the demo](https://www.youtube.com/watch?v=kNa_qY4sOPI)
 
-**Data Visualization**
-- Tableau  
-- Matplotlib
+Ask what to plant next season. The assistant searches the Stardew Valley Wiki, asks follow-up questions, and uses your answers to build a farm plan.
 
-**Cloud & Databases**
-- Microsoft Azure  
-- Microsoft SQL Server
-- 
+`Python` `RAG` `FAISS` `LLMs` `Multi-agent systems`
 
-## 📌 Featured Projects
+#### [YouTube Spam Detection](https://github.com/NingchengLiu/Yotube_spam_detection)
 
-### 📈 Income Prediction using Neural Networks
-**Tech:** Python, TensorFlow/Keras, Scikit-Learn  
-- Built an ANN model on 32,000+ U.S. Census records  
-- Achieved **87.5% validation accuracy** and **AUC 0.9233**  
-- Implemented full preprocessing pipeline:
-  - Isolation Forest for outliers  
-  - KNN imputation  
-  - MinMax scaling  
-- Tuned hyperparameters using **KerasTuner RandomSearch**
+I tested spam filters on 1,956 labeled comments. A random forest using TF-IDF matched the more complex RoBERTa ensemble on the held-out test set. Both scored **96.22% F1**.
 
+`Python` `TF-IDF` `Random Forest` `RoBERTa`
 
-## 📫 Let's Connect
-- LinkedIn: https://www.linkedin.com/in/lucas-liu1230/
-- Email: ningchengh@gmail.com
+### 📊 Machine Learning & Analytics
+
+#### [Rotel · Airbnb Recommendation System](https://github.com/NingchengLiu/Rotman-MMA-Team-4-Airbnb)
+
+Describe your ideal stay, set a budget, and enter your group size. Our team’s prototype uses semantic search to match your preferences with rental listings that fit those constraints.
+
+`Sentence Transformers` `FAISS` `FastAPI` `Streamlit`
+
+#### [Income Prediction with Neural Networks](https://github.com/NingchengLiu/Income-Prediction-ML)
+
+I trained a neural network on U.S. Census data to predict whether annual income exceeds $50,000. I used SHAP to show how factors like education and hours worked influenced individual predictions.
+
+`Python` `TensorFlow` `SHAP`
+
+#### [Toronto Police Service Case Competition](https://github.com/NingchengLiu/RBAC_TPS_Case_Competition)
+
+Pick a TTC stop to see nearby incidents reported to Toronto Police. The interactive map lets you compare hourly patterns on days with and without local events.
+
+`Python` `Streamlit` `GTFS` `Geospatial analysis`
+
+## Tools I use
+
+<img src="assets/python.svg" height="34" alt="Python"> &nbsp; <img src="assets/r.svg" height="34" alt="R"> &nbsp; <img src="assets/scikitlearn.svg" height="34" alt="scikit-learn"> &nbsp; <img src="assets/tensorflow.svg" height="34" alt="TensorFlow"> &nbsp; <img src="assets/streamlit.svg" height="34" alt="Streamlit"> &nbsp; <img src="assets/matplotlib.svg" height="34" alt="Matplotlib">
+
+**Analysis** · Python, SQL, R, Excel<br>
+**Machine learning** · scikit-learn, TensorFlow<br>
+**Visualization** · Streamlit, Tableau, Matplotlib
