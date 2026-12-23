@@ -8,7 +8,7 @@
 **Hi, I'm Lucas 👋**<br>
 I'm a Data Scientist with a background in finance and management analytics. I'm particularly interested in predictive modeling, natural language processing, and the practical applications of AI.
 
-Outside of work, I enjoy building interactive applications, exploring new technologies, and occasionally making my favorite video games a little smarter.
+Outside of work, I enjoy play video game and bike.
 
 [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/lucas-liu1230/) &nbsp; [![Email](assets/email.svg)](mailto:ningcheng1230@gmail.com)
 
